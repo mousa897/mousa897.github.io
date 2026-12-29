@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+/* Design tokens. Each one becomes a Tailwind class:
+   --color-accent gives you bg-accent, text-accent, border-accent, and so on. */
+@theme {
+  --font-sans: "Figtree", sans-serif;
+  --font-display: "Bricolage Grotesque", sans-serif;
+  --font-hand: "Gochi Hand", cursive;
+
+  --color-page: #fbfafd;
+  --color-ink: #211736;
+  --color-muted: #5d5372;
+  --color-night: #2c1c4d;
+  --color-orb: #543a86;
+  --color-accent: #5e3fa0;
+  --color-card: #eee9f7;
+  --color-lilac: #c6b2ec;
+  --color-lettering: #a78adf;
+  --color-mist: #cfc4e3;
+
+  --ease-soft: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  --animate-rise: rise 0.7s var(--ease-soft);
+  --animate-from-left: from-left 0.8s var(--ease-soft);
+  --animate-from-right: from-right 0.8s var(--ease-soft);
+  --animate-draw: draw 1s 0.5s ease-out backwards;
+
+  @keyframes rise {
+    from {
+      transform: translateY(60px);
+    }
+  }
+  @keyframes from-left {
+    from {
+      transform: translateX(-50px);
+    }
+  }
+  @keyframes from-right {
+    from {
+      transform: translateX(50px);
+    }
+  }
+  @keyframes draw {
+    from {
+      stroke-dashoffset: 1;
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-page font-sans text-[17px] leading-[1.6] text-ink;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-lettering);
+    outline-offset: 4px;
+  }
+
+  /* Respect people who turn animations off on their device. */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
