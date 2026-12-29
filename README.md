@@ -21,8 +21,7 @@ Then open the address it prints, usually http://localhost:5173.
 | Images | `src/assets/` |
 | CV file | `public/Mousa_Hayder_Ali_CV.pdf` |
 
-## Deploy on Vercel
+## Deploy
 
-1. Push this folder to a new GitHub repository.
-2. In Vercel, choose **Add New > Project** and import the repository.
-3. Keep the detected Vite settings and press **Deploy**.
+Every push to `main` deploys the site to https://mousa897.github.io
+through `.github/workflows/deploy.yml`. Vercel also deploys it as a backup.
