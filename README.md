@@ -23,5 +23,7 @@ Then open the address it prints, usually http://localhost:5173.
 
 ## Deploy
 
-Every push to `main` deploys the site to https://mousa897.github.io
-through `.github/workflows/deploy.yml`. Vercel also deploys it as a backup.
+Live site: https://mousa-ali.vercel.app
+
+Every push to `main` deploys to Vercel. It also deploys a backup copy to
+https://mousa897.github.io through `.github/workflows/deploy.yml`.
