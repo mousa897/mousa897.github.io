@@ -1,5 +1,5 @@
 function ProjectCard({ project }) {
-  const { title, text, detail, stack, demo, code, note, image, alt, tilt, tape } = project;
+  const { title, text, detail, stack, demo, code, codeNote, note, image, alt, tilt, tape } = project;
 
   return (
     // "group" lets the screenshot react when any part of the card is hovered.
@@ -22,15 +22,19 @@ function ProjectCard({ project }) {
           >
             Live demo
           </a>
-          <a
-            href={code}
-            target="_blank"
-            rel="noreferrer"
-            aria-label={`${title} code on GitHub`}
-            className="py-2 underline hover:text-accent"
-          >
-            Code
-          </a>
+          {code ? (
+            <a
+              href={code}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={`${title} code on GitHub`}
+              className="py-2 underline hover:text-accent"
+            >
+              Code
+            </a>
+          ) : (
+            <span className="font-normal">{codeNote}</span>
+          )}
         </div>
 
         {note && (

@@ -31,7 +31,7 @@ export const projects = [
     detail: "Playing with friends? Everyone joins with a code, votes live, and the top game wins.",
     stack: "React, TypeScript, Node.js, Express, Socket.IO, MongoDB",
     demo: "https://gamocracy.onrender.com/",
-    code: "https://github.com/mousa897/Gamocracy",
+    codeNote: "Private code, happy to walk you through it",
     image: gamocracyShot,
     alt: "Gamocracy Discover page with the game of the day and popular games",
     tilt: "rotate-2",
