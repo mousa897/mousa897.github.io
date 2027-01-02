@@ -1,6 +1,6 @@
 // All the text on the site that is likely to change lives in this file.
 import jobBoardShot from "../assets/jobboard.webp";
-import gamersHubShot from "../assets/gamershub.webp";
+import gamocracyShot from "../assets/gamocracy.webp";
 import natoursShot from "../assets/natours.webp";
 
 export const links = {
@@ -26,14 +26,14 @@ export const projects = [
     tape: "left-[40%] -rotate-[5deg]",
   },
   {
-    title: "Gamers' Hub",
-    text: "Search any game, add it to your collection, then rate, sort and filter it.",
-    detail: "Your list is saved in the browser, so it works without an account.",
-    stack: "React, Tailwind CSS, RAWG API",
-    demo: "https://game-backlog-mocha.vercel.app/",
-    code: "https://github.com/mousa897/game-backlog",
-    image: gamersHubShot,
-    alt: "Gamers' Hub backlog page with a featured game and collection stats",
+    title: "Gamocracy",
+    text: "Keep track of your games, discover new ones and get five ideas for what to play.",
+    detail: "Playing with friends? Everyone joins with a code, votes live, and the top game wins.",
+    stack: "React, TypeScript, Node.js, Express, Socket.IO, MongoDB",
+    demo: "https://gamocracy.onrender.com/",
+    code: "https://github.com/mousa897/Gamocracy",
+    image: gamocracyShot,
+    alt: "Gamocracy Discover page with the game of the day and popular games",
     tilt: "rotate-2",
     tape: "left-[45%] rotate-[5deg]",
   },
